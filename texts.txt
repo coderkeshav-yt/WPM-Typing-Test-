@@ -1,0 +1,17 @@
+[easy]
+The quick brown fox jumps over the lazy dog.
+Never underestimate the power of a good book.
+The sun is very bright today.
+A journey begins with a single step.
+
+[medium]
+Technology has revolutionized the way we live and work.
+Success is not final, failure is not fatal: it is the courage to continue that counts.
+The moon, a silent guardian of the night, casts its silvery glow upon the slumbering world.
+Learning a new language opens up a new world of communication.
+
+[hard]
+A complex system that works is invariably found to have evolved from a simple system that worked.
+Juxtaposing intricate glyphs, the cryptic manuscript baffled even the most perspicacious philologists.
+The ubiquity of smartphones (c. 2007-2025) has irrevocably altered sociocultural paradigms.
+Quantum mechanics' non-deterministic probabilities present a profound ontological quandary.
